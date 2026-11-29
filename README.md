@@ -49,22 +49,22 @@ For managing, analyzing, editing, and visualizing geographic data.
 
 Libraries for creating web maps:
 
-* [Leaflet](https://github.com/Leaflet/Leaflet) ⭐ 46,005 | 🐛 209 | 🌐 JavaScript | 📅 2026-11-27 - The leading open-source JavaScript library for mobile-friendly interactive maps. ![GitHub stars](https://img.shields.io/github/stars/Leaflet/Leaflet?style=social)
-* [Cesium.js](https://github.com/CesiumGS/cesium) ⭐ 15,993 | 🐛 1,700 | 🌐 JavaScript | 📅 2026-11-26 - An open-source JavaScript library for world-class 3D mapping of geospatial data. ![GitHub stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social)
-* [Deck.GL](https://github.com/visgl/deck.gl) ⭐ 14,834 | 🐛 662 | 🌐 TypeScript | 📅 2026-11-28 - WebGL2 powered geospatial visualization layers. ![GitHub stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social)
-* [OpenLayers](https://github.com/openlayers/openlayers) ⭐ 12,691 | 🐛 893 | 🌐 JavaScript | 📅 2026-11-28 - A high-performance, feature-packed library for creating interactive maps on the web. ![GitHub stars](https://img.shields.io/github/stars/openlayers/openlayers?style=social)
-* [Mapbox GL JS](https://github.com/mapbox/mapbox-gl-js) ⭐ 12,503 | 🐛 1,464 | 🌐 TypeScript | 📅 2026-11-27 - JavaScript library that uses WebGL to render interactive maps from vector tiles. ![GitHub stars](https://img.shields.io/github/stars/mapbox/mapbox-gl-js?style=social)
-* [maplibre](https://github.com/maplibre/maplibre-gl-js) ⭐ 12,198 | 🐛 316 | 🌐 TypeScript | 📅 2026-11-28 - It originated as an open-source fork of mapbox-gl-js, before their switch to a non-OSS license in December 2020. ![GitHub stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social)
-* [react-map-gl](https://github.com/visgl/react-map-gl) ⭐ 8,513 | 🐛 109 | 🌐 TypeScript | 📅 2026-10-24 - React wrapper for MapLibre GL JS and Mapbox GL JS. ![GitHub stars](https://img.shields.io/github/stars/visgl/react-map-gl?style=social)
+* [Leaflet](https://github.com/Leaflet/Leaflet) ⭐ 46,006 | 🐛 209 | 🌐 JavaScript | 📅 2026-11-29 - The leading open-source JavaScript library for mobile-friendly interactive maps. ![GitHub stars](https://img.shields.io/github/stars/Leaflet/Leaflet?style=social)
+* [Cesium.js](https://github.com/CesiumGS/cesium) ⭐ 15,994 | 🐛 1,700 | 🌐 JavaScript | 📅 2026-11-26 - An open-source JavaScript library for world-class 3D mapping of geospatial data. ![GitHub stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social)
+* [Deck.GL](https://github.com/visgl/deck.gl) ⭐ 14,843 | 🐛 657 | 🌐 TypeScript | 📅 2026-11-29 - WebGL2 powered geospatial visualization layers. ![GitHub stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social)
+* [OpenLayers](https://github.com/openlayers/openlayers) ⭐ 12,692 | 🐛 892 | 🌐 JavaScript | 📅 2026-11-29 - A high-performance, feature-packed library for creating interactive maps on the web. ![GitHub stars](https://img.shields.io/github/stars/openlayers/openlayers?style=social)
+* [Mapbox GL JS](https://github.com/mapbox/mapbox-gl-js) ⭐ 12,503 | 🐛 1,464 | 🌐 TypeScript | 📅 2026-11-29 - JavaScript library that uses WebGL to render interactive maps from vector tiles. ![GitHub stars](https://img.shields.io/github/stars/mapbox/mapbox-gl-js?style=social)
+* [maplibre](https://github.com/maplibre/maplibre-gl-js) ⭐ 12,208 | 🐛 315 | 🌐 TypeScript | 📅 2026-11-28 - It originated as an open-source fork of mapbox-gl-js, before their switch to a non-OSS license in December 2020. ![GitHub stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social)
+* [react-map-gl](https://github.com/visgl/react-map-gl) ⭐ 8,514 | 🐛 109 | 🌐 TypeScript | 📅 2026-10-24 - React wrapper for MapLibre GL JS and Mapbox GL JS. ![GitHub stars](https://img.shields.io/github/stars/visgl/react-map-gl?style=social)
 * [MapTalks.js](https://github.com/maptalks/maptalks.js) ⭐ 4,540 | 🐛 124 | 🌐 HTML | 📅 2026-11-02 - An open-source JavaScript library for integrated 2D/3D maps. ![GitHub stars](https://img.shields.io/github/stars/maptalks/maptalks.js?style=social)
 * [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) ⭐ 4,175 | 🐛 18 | 🌐 JavaScript | 📅 2026-11-25 - Marker clustering plugin for Leaflet. ![GitHub stars](https://img.shields.io/github/stars/Leaflet/Leaflet.markercluster?style=social)
 * [antvis L7](https://github.com/antvis/L7) ⭐ 4,086 | 🐛 213 | 🌐 TypeScript | 📅 2026-11-13 - Large-scale WebGL-powered Geospatial Data Visualization. ![GitHub stars](https://img.shields.io/github/stars/antvis/L7?style=social)
 * [datamaps](https://github.com/markmarkoh/datamaps) ⭐ 3,799 | 🐛 228 | 🌐 JavaScript | 📅 2026-02-10 - Customizable map visualizations in one file. ![GitHub stars](https://img.shields.io/github/stars/markmarkoh/datamaps?style=social)
 * [react-simple-maps](https://github.com/zcreativelabs/react-simple-maps) ⭐ 3,392 | 🐛 170 | 🌐 TypeScript | 📅 2026-09-12 - An SVG mapping component library for React, built on top of d3-geo. ![GitHub stars](https://img.shields.io/github/stars/zcreativelabs/react-simple-maps?style=social)
-* [globe.gl](https://github.com/vasturiano/globe.gl) ⭐ 3,248 | 🐛 133 | 🌐 HTML | 📅 2026-08-22 - This library is a convenience wrapper around the three-globe plugin, using ThreeJS/WebGL for 3D rendering. ![GitHub stars](https://img.shields.io/github/stars/vasturiano/globe.gl?style=social)
-* [Leaflet-Geoman](https://github.com/geoman-io/leaflet-geoman) ⭐ 2,441 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-26 - Drawing, editing and snapping plugin for Leaflet. ![GitHub stars](https://img.shields.io/github/stars/geoman-io/leaflet-geoman?style=social)
+* [globe.gl](https://github.com/vasturiano/globe.gl) ⭐ 3,250 | 🐛 133 | 🌐 HTML | 📅 2026-08-22 - This library is a convenience wrapper around the three-globe plugin, using ThreeJS/WebGL for 3D rendering. ![GitHub stars](https://img.shields.io/github/stars/vasturiano/globe.gl?style=social)
+* [Leaflet-Geoman](https://github.com/geoman-io/leaflet-geoman) ⭐ 2,441 | 🐛 20 | 🌐 TypeScript | 📅 2026-11-28 - Drawing, editing and snapping plugin for Leaflet. ![GitHub stars](https://img.shields.io/github/stars/geoman-io/leaflet-geoman?style=social)
 * [Tangram](https://github.com/tangrams/tangram) ⭐ 2,340 | 🐛 66 | 🌐 JavaScript | 📅 2026-02-08 - WebGL map rendering engine for creative cartography. ![GitHub stars](https://img.shields.io/github/stars/tangrams/tangram?style=social)
-* [TerriaJS](https://github.com/TerriaJS/terriajs) ⭐ 1,410 | 🐛 879 | 🌐 TypeScript | 📅 2026-11-27 - A library for building rich, web-based geospatial data explorers. ![GitHub stars](https://img.shields.io/github/stars/TerriaJS/terriajs?style=social)
+* [TerriaJS](https://github.com/TerriaJS/terriajs) ⭐ 1,410 | 🐛 881 | 🌐 TypeScript | 📅 2026-11-27 - A library for building rich, web-based geospatial data explorers. ![GitHub stars](https://img.shields.io/github/stars/TerriaJS/terriajs?style=social)
 * [iTowns](https://github.com/iTowns/itowns) ⭐ 1,280 | 🐛 302 | 🌐 JavaScript | 📅 2026-11-19 - A Three.js-based framework written in JavaScript/WebGL for visualizing 3D geospatial data. ![GitHub stars](https://img.shields.io/github/stars/iTowns/itowns?style=social)
 * [d3-geo-projection](https://github.com/d3/d3-geo-projection) ⭐ 1,155 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-27 - Extended geographic projections. ![GitHub stars](https://img.shields.io/github/stars/d3/d3-geo-projection?style=social)
 * [Terra Draw](https://github.com/JamesLMilner/terra-draw) ⭐ 1,143 | 🐛 62 | 🌐 TypeScript | 📅 2026-11-18 - Library-agnostic drawing and editing for MapLibre, OpenLayers, Leaflet and more. ![GitHub stars](https://img.shields.io/github/stars/JamesLMilner/terra-draw?style=social)
@@ -72,7 +72,7 @@ Libraries for creating web maps:
 * [ArcGIS REST JS](https://github.com/Esri/arcgis-rest-js) ⭐ 394 | 🐛 54 | 🌐 TypeScript | 📅 2026-11-23 - Compact, modular JavaScript wrappers for the ArcGIS REST API that run in Node.js and modern browsers. ![GitHub stars](https://img.shields.io/github/stars/Esri/arcgis-rest-js?style=social)
 * [d3-geo-voronoi](https://github.com/Fil/d3-geo-voronoi) ⭐ 279 | 🐛 9 | 🌐 JavaScript | 📅 2026-03-26 - Voronoi diagrams and Delaunay triangulation for the sphere. ![GitHub stars](https://img.shields.io/github/stars/Fil/d3-geo-voronoi?style=social)
 * [gridviz](https://github.com/eurostat/gridviz) ⭐ 250 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-24 - A package for visualizing gridded data. ![GitHub stars](https://img.shields.io/github/stars/eurostat/gridviz?style=social)
-* [Eurostat-map](https://github.com/eurostat/eurostat-map.js) ⭐ 110 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-27 - Data-driven maps. ![GitHub stars](https://img.shields.io/github/stars/eurostat/eurostat-map.js?style=social)
+* [Eurostat-map](https://github.com/eurostat/eurostat-map.js) ⭐ 110 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-29 - Data-driven maps. ![GitHub stars](https://img.shields.io/github/stars/eurostat/eurostat-map.js?style=social)
 * [ArcGIS Maps SDK for JavaScript](https://developers.arcgis.com/javascript/latest/) - Modern JavaScript API and web component library for building interactive 2D and 3D web apps for the browser.
 * [Google Maps](https://developers.google.com/maps/documentation/javascript) - JavaScript API for Google Maps.
 * [HERE maps API](https://developer.here.com/develop/javascript-api) - Build web applications with feature-rich and customizable HERE maps.
@@ -82,9 +82,9 @@ Libraries for creating web maps:
 Libraries that help you analyse and process geospatial data:
 
 * [Turf.js](https://github.com/Turfjs/turf) ⭐ 10,559 | 🐛 313 | 🌐 TypeScript | 📅 2026-11-25 - A JavaScript library for spatial analysis. ![GitHub stars](https://img.shields.io/github/stars/Turfjs/turf?style=social)
-* [topoJSON](https://github.com/topojson/topojson) ⭐ 4,903 | 🐛 16 | 🌐 JavaScript | 📅 2024-09-20 - Convert GeoJSON to TopoJSON for use in D3 maps. ![GitHub stars](https://img.shields.io/github/stars/topojson/topojson?style=social)
+* [topoJSON](https://github.com/topojson/topojson) ⭐ 4,904 | 🐛 16 | 🌐 JavaScript | 📅 2024-09-20 - Convert GeoJSON to TopoJSON for use in D3 maps. ![GitHub stars](https://img.shields.io/github/stars/topojson/topojson?style=social)
 * [geolib](https://github.com/manuelbieh/geolib) ⭐ 4,280 | 🐛 4 | 🌐 JavaScript | 📅 2026-11-07 - Library to provide basic geospatial operations. ![GitHub stars](https://img.shields.io/github/stars/manuelbieh/geolib?style=social)
-* [PMTiles](https://github.com/protomaps/PMTiles) ⭐ 3,288 | 🐛 23 | 🌐 TypeScript | 📅 2026-09-16 - Single-file tile archive format that can be read in the browser via HTTP range requests. ![GitHub stars](https://img.shields.io/github/stars/protomaps/PMTiles?style=social)
+* [PMTiles](https://github.com/protomaps/PMTiles) ⭐ 3,293 | 🐛 23 | 🌐 TypeScript | 📅 2026-09-16 - Single-file tile archive format that can be read in the browser via HTTP range requests. ![GitHub stars](https://img.shields.io/github/stars/protomaps/PMTiles?style=social)
 * [rbush](https://github.com/mourner/rbush) ⭐ 2,792 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-26 - A high-performance JavaScript library for 2D spatial indexing. ![GitHub stars](https://img.shields.io/github/stars/mourner/rbush?style=social)
 * [Earcut](https://github.com/mapbox/earcut) ⭐ 2,634 | 🐛 2 | 🌐 JavaScript | 📅 2026-10-23 - Fast polygon triangulation for WebGL rendering. ![GitHub stars](https://img.shields.io/github/stars/mapbox/earcut?style=social)
 * [awesome-GeoJSON](https://github.com/tmcw/awesome-geojson) ⭐ 2,558 | 🐛 1 | 📅 2026-11-12 - Catalogue of GeoJSON tools. ![GitHub stars](https://img.shields.io/github/stars/tmcw/awesome-geojson?style=social)
@@ -93,12 +93,12 @@ Libraries that help you analyse and process geospatial data:
 * [geojson-vt](https://github.com/mapbox/geojson-vt) ⭐ 2,083 | 🐛 12 | 🌐 JavaScript | 📅 2026-09-30 - A highly efficient JavaScript library for slicing GeoJSON data. ![GitHub stars](https://img.shields.io/github/stars/mapbox/geojson-vt?style=social)
 * [flatbush](https://github.com/mourner/flatbush) ⭐ 1,630 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-26 - A really fast static spatial index for 2D points and rectangles in JavaScript. ![GitHub stars](https://img.shields.io/github/stars/mourner/flatbush?style=social)
 * [JSTS](https://github.com/bjornharrtell/jsts) ⭐ 1,564 | 🐛 11 | 🌐 JavaScript | 📅 2025-01-02 - JavaScript Topology Suite. ![GitHub stars](https://img.shields.io/github/stars/bjornharrtell/jsts?style=social)
-* [Polylabel](https://github.com/mapbox/polylabel) ⭐ 1,559 | 🐛 12 | 🌐 JavaScript | 📅 2026-06-25 - Finds the pole of inaccessibility of a polygon, for label placement. ![GitHub stars](https://img.shields.io/github/stars/mapbox/polylabel?style=social)
+* [Polylabel](https://github.com/mapbox/polylabel) ⭐ 1,560 | 🐛 12 | 🌐 JavaScript | 📅 2026-06-25 - Finds the pole of inaccessibility of a polygon, for label placement. ![GitHub stars](https://img.shields.io/github/stars/mapbox/polylabel?style=social)
 * [geoparquet](https://github.com/opengeospatial/geoparquet) ⭐ 1,112 | 🐛 51 | 🌐 Python | 📅 2026-11-21 - Encoding geospatial data in Apache Parquet. ![GitHub stars](https://img.shields.io/github/stars/opengeospatial/geoparquet?style=social)
 * [Geometric.js](https://github.com/HarryStevens/geometric) ⭐ 1,106 | 🐛 0 | 🌐 JavaScript | 📅 2026-06-19 - A JavaScript library for doing geometry. ![GitHub stars](https://img.shields.io/github/stars/HarryStevens/geometric?style=social)
 * [GeoTiff.js](https://github.com/geotiffjs/geotiff.js) ⭐ 1,061 | 🐛 93 | 🌐 JavaScript | 📅 2026-11-26 - Parse TIFF files for visualization or analysis. ![GitHub stars](https://img.shields.io/github/stars/geotiffjs/geotiff.js?style=social)
-* [geobuf](https://github.com/mapbox/geobuf) ⭐ 1,039 | 🐛 34 | 🌐 JavaScript | 📅 2026-06-29 - A compact binary encoding for geographic data. ![GitHub stars](https://img.shields.io/github/stars/mapbox/geobuf?style=social)
-* [loaders.gl](https://github.com/visgl/loaders.gl) ⭐ 862 | 🐛 10 | 🌐 TypeScript | 📅 2026-11-28 - Loaders for geospatial and 3D formats such as MVT, Shapefile, 3D Tiles, LAS/LAZ and COG. ![GitHub stars](https://img.shields.io/github/stars/visgl/loaders.gl?style=social)
+* [geobuf](https://github.com/mapbox/geobuf) ⭐ 1,040 | 🐛 34 | 🌐 JavaScript | 📅 2026-06-29 - A compact binary encoding for geographic data. ![GitHub stars](https://img.shields.io/github/stars/mapbox/geobuf?style=social)
+* [loaders.gl](https://github.com/visgl/loaders.gl) ⭐ 862 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-29 - Loaders for geospatial and 3D formats such as MVT, Shapefile, 3D Tiles, LAS/LAZ and COG. ![GitHub stars](https://img.shields.io/github/stars/visgl/loaders.gl?style=social)
 * [FlatGeoBuf](https://github.com/flatgeobuf/flatgeobuf) ⭐ 829 | 🐛 35 | 🌐 Rust | 📅 2026-11-02 - A performant binary encoding for geographic data based on flatbuffers. ![GitHub stars](https://img.shields.io/github/stars/flatgeobuf/flatgeobuf?style=social)
 * [koop](https://github.com/koopjs/koop) ⭐ 716 | 🐛 61 | 🌐 JavaScript | 📅 2026-11-16 - A JavaScript toolkit for connecting incompatible spatial APIs. ![GitHub stars](https://img.shields.io/github/stars/koopjs/koop?style=social)
 * [flatten-js](https://github.com/alexbol99/flatten-js) ⭐ 655 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-28 - For manipulating geometrical shapes, finding intersections, checking inclusion, calculating distance, transformations, and more. ![GitHub stars](https://img.shields.io/github/stars/alexbol99/flatten-js?style=social)
@@ -126,10 +126,10 @@ Tools for visualizing point clouds with web browsers:
 
 Resources for frontend earth observation and remote sensing:
 
-* [EOSDIS Worldview](https://github.com/nasa-gibs/worldview) ⭐ 1,977 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-27 - Interactive interface for browsing global, full-resolution satellite imagery. ![GitHub stars](https://img.shields.io/github/stars/nasa-gibs/worldview?style=social)
-* [Spectral](https://github.com/awesome-spectral-indices/awesome-spectral-indices) ⭐ 1,213 | 🐛 27 | 🌐 Python | 📅 2026-11-26 - Awesome Spectral Indices for the Google Earth Engine JavaScript API. ![GitHub stars](https://img.shields.io/github/stars/awesome-spectral-indices/awesome-spectral-indices?style=social)
-* [Sentinel Hub custom scripts](https://github.com/sentinel-hub/custom-scripts) ⭐ 709 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-25 - A repository of custom scripts to be used with Sentinel Hub. ![GitHub stars](https://img.shields.io/github/stars/sentinel-hub/custom-scripts?style=social)
-* [STAC Browser](https://github.com/radiantearth/stac-browser) ⭐ 437 | 🐛 92 | 🌐 JavaScript | 📅 2026-11-26 - Web UI for browsing and searching STAC catalogs and APIs. ![GitHub stars](https://img.shields.io/github/stars/radiantearth/stac-browser?style=social)
+* [EOSDIS Worldview](https://github.com/nasa-gibs/worldview) ⭐ 1,978 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-27 - Interactive interface for browsing global, full-resolution satellite imagery. ![GitHub stars](https://img.shields.io/github/stars/nasa-gibs/worldview?style=social)
+* [Spectral](https://github.com/awesome-spectral-indices/awesome-spectral-indices) ⭐ 1,213 | 🐛 27 | 🌐 Python | 📅 2026-11-29 - Awesome Spectral Indices for the Google Earth Engine JavaScript API. ![GitHub stars](https://img.shields.io/github/stars/awesome-spectral-indices/awesome-spectral-indices?style=social)
+* [Sentinel Hub custom scripts](https://github.com/sentinel-hub/custom-scripts) ⭐ 710 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-25 - A repository of custom scripts to be used with Sentinel Hub. ![GitHub stars](https://img.shields.io/github/stars/sentinel-hub/custom-scripts?style=social)
+* [STAC Browser](https://github.com/radiantearth/stac-browser) ⭐ 438 | 🐛 92 | 🌐 JavaScript | 📅 2026-11-26 - Web UI for browsing and searching STAC catalogs and APIs. ![GitHub stars](https://img.shields.io/github/stars/radiantearth/stac-browser?style=social)
 * [sentinelhub-js](https://github.com/sentinel-hub/sentinelhub-js/) ⭐ 58 | 🐛 26 | 🌐 TypeScript | 📅 2026-06-18 - Download and process satellite imagery using Sentinel Hub services. ![GitHub stars](https://img.shields.io/github/stars/sentinel-hub/sentinelhub-js?style=social)
 * [Google Earth Engine](https://developers.google.com/earth-engine/tutorials/tutorial_api_01) - Geospatial processing service.
 
@@ -141,7 +141,7 @@ A collection of geospatial open data sources:
 
 Data available for download:
 
-* [Sentinel Hub custom scripts](https://github.com/sentinel-hub/custom-scripts) ⭐ 709 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-25 - Repository of custom scripts for Sentinel Hub. ![GitHub stars](https://img.shields.io/github/stars/sentinel-hub/custom-scripts?style=social)
+* [Sentinel Hub custom scripts](https://github.com/sentinel-hub/custom-scripts) ⭐ 710 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-25 - Repository of custom scripts for Sentinel Hub. ![GitHub stars](https://img.shields.io/github/stars/sentinel-hub/custom-scripts?style=social)
 * [Ookla internet speed data](https://github.com/teamookla/ookla-open-data) ⭐ 325 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-04-16 - Global network performance metrics. ![GitHub stars](https://img.shields.io/github/stars/teamookla/ookla-open-data?style=social)
 * [ArcGIS Hub](https://hub.arcgis.com/) - Over 380,000 open datasets.
 * [Copernicus global DEM](https://ec.europa.eu/eurostat/web/gisco/geodata/digital-elevation-model/copernicus#Elevation) - Global elevation tiles.
@@ -170,8 +170,8 @@ Data available for download:
 
 Restful APIs for consuming geospatial data on the fly:
 
-* [OpenFreeMap](https://github.com/hyperknot/openfreemap) ⭐ 6,537 | 🐛 11 | 🌐 Python | 📅 2026-11-27 - Free, self-hostable OpenStreetMap vector tiles with no API key. ![GitHub stars](https://img.shields.io/github/stars/hyperknot/openfreemap?style=social)
-* [OpenSky API](https://github.com/openskynetwork/opensky-api) ⭐ 476 | 🐛 17 | 🌐 Python | 📅 2026-11-28 - Retrieve live airspace information. ![GitHub stars](https://img.shields.io/github/stars/openskynetwork/opensky-api?style=social)
+* [OpenFreeMap](https://github.com/hyperknot/openfreemap) ⭐ 6,540 | 🐛 11 | 🌐 Python | 📅 2026-11-27 - Free, self-hostable OpenStreetMap vector tiles with no API key. ![GitHub stars](https://img.shields.io/github/stars/hyperknot/openfreemap?style=social)
+* [OpenSky API](https://github.com/openskynetwork/opensky-api) ⭐ 476 | 🐛 16 | 🌐 Python | 📅 2026-11-28 - Retrieve live airspace information. ![GitHub stars](https://img.shields.io/github/stars/openskynetwork/opensky-api?style=social)
 * [movebank-api](https://github.com/movebank/movebank-api-doc) ⭐ 195 | 🐛 14 | 🌐 Python | 📅 2026-01-02 - Platform for animal tracking data. ![GitHub stars](https://img.shields.io/github/stars/movebank/movebank-api-doc?style=social)
 * [ZipCheckup API](https://github.com/artakulov/us-water-quality-data) ⭐ 4 | 🐛 0 | 📅 2026-10-23 - Free REST API for US ZIP-level environmental safety data: water quality, air quality, PFAS, radon, lead, flood risk. ![GitHub stars](https://img.shields.io/github/stars/artakulov/us-water-quality-data?style=social)
 * [Address API](https://gisco-services.ec.europa.eu/addressapi/docs/) - Pan-European address data with geocoding and reverse-geocoding.
@@ -207,9 +207,9 @@ Restful APIs for consuming geospatial data on the fly:
 
 Compilations and repositories of open geospatial datasets:
 
-* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,543 | 🐛 171 | 📅 2026-11-27 - An awesome repository full of open datasets from an abundance of different categories.  ![GitHub stars](https://img.shields.io/github/stars/awesomedata/awesome-public-datasets?style=social)
-* [Public APIs](https://github.com/public-apis-dev/public-apis) ⭐ 9,788 | 🐛 48 | 🌐 JavaScript | 📅 2026-11-28 - A collective list of free APIs for use in software and web development. ![GitHub stars](https://img.shields.io/github/stars/public-apis-dev/public-apis?style=social)
-* [Awesome MapLibre](https://github.com/maplibre/awesome-maplibre) ⭐ 1,112 | 🐛 3 | 📅 2026-11-26 - Curated list of MapLibre resources. ![GitHub stars](https://img.shields.io/github/stars/maplibre/awesome-maplibre?style=social)
+* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,553 | 🐛 172 | 📅 2026-11-28 - An awesome repository full of open datasets from an abundance of different categories.  ![GitHub stars](https://img.shields.io/github/stars/awesomedata/awesome-public-datasets?style=social)
+* [Public APIs](https://github.com/public-apis-dev/public-apis) ⭐ 9,793 | 🐛 51 | 🌐 JavaScript | 📅 2026-11-29 - A collective list of free APIs for use in software and web development. ![GitHub stars](https://img.shields.io/github/stars/public-apis-dev/public-apis?style=social)
+* [Awesome MapLibre](https://github.com/maplibre/awesome-maplibre) ⭐ 1,113 | 🐛 3 | 📅 2026-11-26 - Curated list of MapLibre resources. ![GitHub stars](https://img.shields.io/github/stars/maplibre/awesome-maplibre?style=social)
 * [David Rumsey map collection](https://www.davidrumsey.com/) - Historical map archives.
 * [Free GIS data](https://freegisdata.rtwilson.com/) - Links to over 500 sites providing freely available geographic datasets.
 * [WRI](https://datasets.wri.org/) - World Resources Institute.
@@ -285,13 +285,13 @@ A compilation of interesting web maps:
 
 Plug-and-play geospatial web apps:
 
-* [GeoLibre](https://github.com/opengeos/GeoLibre) ⭐ 8,915 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-28 - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data across desktop and web environments, with a responsive layout for mobile screens. ![GitHub stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=social)
-* [Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator) ⭐ 6,249 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-28 - Free web application for creating and editing fantasy maps. ![GitHub stars](https://img.shields.io/github/stars/Azgaar/Fantasy-Map-Generator?style=social)
-* [iD](https://github.com/openstreetmap/iD) ⭐ 3,934 | 🐛 985 | 🌐 JavaScript | 📅 2026-11-27 - The OpenStreetMap web map editor. ![GitHub stars](https://img.shields.io/github/stars/openstreetmap/iD?style=social)
+* [GeoLibre](https://github.com/opengeos/GeoLibre) ⭐ 9,055 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-29 - A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data across desktop and web environments, with a responsive layout for mobile screens. ![GitHub stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=social)
+* [Fantasy Map Generator](https://github.com/Azgaar/Fantasy-Map-Generator) ⭐ 6,255 | 🐛 19 | 🌐 TypeScript | 📅 2026-11-29 - Free web application for creating and editing fantasy maps. ![GitHub stars](https://img.shields.io/github/stars/Azgaar/Fantasy-Map-Generator?style=social)
+* [iD](https://github.com/openstreetmap/iD) ⭐ 3,935 | 🐛 988 | 🌐 JavaScript | 📅 2026-11-27 - The OpenStreetMap web map editor. ![GitHub stars](https://img.shields.io/github/stars/openstreetmap/iD?style=social)
 * [Maputnik](https://github.com/maputnik/editor) ⭐ 2,672 | 🐛 92 | 🌐 TypeScript | 📅 2026-11-27 - Free and open visual editor for Mapbox GL styles. ![GitHub stars](https://img.shields.io/github/stars/maputnik/editor?style=social)
 * [uMap](https://github.com/umap-project/umap) ⭐ 1,639 | 🐛 396 | 🌐 JavaScript | 📅 2026-11-24 - Create maps with OpenStreetMap layers and embed them in your site. ![GitHub stars](https://img.shields.io/github/stars/umap-project/umap?style=social)
 * [Datawrapper](https://github.com/datawrapper/datawrapper) ⭐ 1,465 | 🐛 75 | 🌐 TypeScript | 📅 2025-03-30 - Create charts, maps, and tables.
-* [gpx studio](https://github.com/gpxstudio/gpx.studio) ⭐ 1,273 | 🐛 90 | 🌐 MDX | 📅 2026-11-24 - Online tool for GPX editing.
+* [gpx studio](https://github.com/gpxstudio/gpx.studio) ⭐ 1,273 | 🐛 90 | 🌐 MDX | 📅 2026-11-29 - Online tool for GPX editing.
 * [Peak Map](https://github.com/anvaka/peak-map) ⭐ 647 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-22 - Visualizes elevation of any area on the map with filled area charts. ![GitHub stars](https://img.shields.io/github/stars/anvaka/peak-map?style=social)
 * [Pharos AI](https://conflicts.app) - Open-source real-time intelligence dashboard for geopolitical conflict tracking with interactive DeckGL/MapLibre geospatial visualization. ([Source Code](https://github.com/Juliusolsson05/pharos-ai) ⭐ 189 | 🐛 24 | 🌐 TypeScript | 📅 2026-05-16) ![GitHub stars](https://img.shields.io/github/stars/Juliusolsson05/pharos-ai?style=social)
 * [Pumperly](https://github.com/GeiserX/pumperly) ⭐ 48 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-26 - Open-source fuel price comparison and EV charging route planner using MapLibre GL JS, PostGIS, Valhalla routing, and Photon geocoding. ![GitHub stars](https://img.shields.io/github/stars/GeiserX/pumperly?style=social)
@@ -313,7 +313,7 @@ Plug-and-play geospatial web apps:
 
 Colour usage is very important in data visualisation and cartography. Here are some tools to help you choose the best colours for your maps:
 
-* [Textures.js](https://github.com/riccardoscalco/textures) ⭐ 6,088 | 🐛 21 | 🌐 JavaScript | 📅 2023-01-01 - JavaScript library for creating SVG patterns, designed for data visualization. ![GitHub stars](https://img.shields.io/github/stars/riccardoscalco/textures?style=social)
+* [Textures.js](https://github.com/riccardoscalco/textures) ⭐ 6,091 | 🐛 21 | 🌐 JavaScript | 📅 2023-01-01 - JavaScript library for creating SVG patterns, designed for data visualization. ![GitHub stars](https://img.shields.io/github/stars/riccardoscalco/textures?style=social)
 * [CartoColor](https://github.com/CartoDB/CartoColor) ⭐ 236 | 🐛 10 | 🌐 TypeScript | 📅 2025-02-11 - A set of custom color palettes built on top of standards for color use on maps. ![GitHub stars](https://img.shields.io/github/stars/CartoDB/CartoColor?style=social)
 * [Dicopal.js](https://github.com/riatelab/dicopal.js) ⭐ 35 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-10 - Discrete color palettes for JavaScript. ![GitHub stars](https://img.shields.io/github/stars/riatelab/dicopal.js?style=social)
 * [Chroma.js Color Palette Helper](https://gka.github.io/palettes/#/9) - Chroma.js-powered tool for mastering multi-hued, multi-stop color scales. ![GitHub stars](https://img.shields.io/github/stars/gka/palettes?style=social)
@@ -356,4 +356,4 @@ If you have any questions about this list, please don't hesitate to contact me [
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
